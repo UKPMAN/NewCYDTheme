@@ -14,9 +14,9 @@
 // ═══════════════════════════════════════════════════════════════════════════
 
 #include <TFT_eSPI.h>
-#include <Fonts/FreeSansBold9pt7b.h>
-#include <Fonts/FreeSansBold12pt7b.h>
-#include <Fonts/FreeSansBold18pt7b.h>
+#include <Fonts/GFXFF/FreeSansBold9pt7b.h>
+#include <Fonts/GFXFF/FreeSansBold12pt7b.h>
+#include <Fonts/GFXFF/FreeSansBold18pt7b.h>
 
 #define Nosifer_Regular10pt7b FreeSansBold9pt7b   // module/screen titles (~40 call sites)
 #define Nosifer_Regular12pt7b FreeSansBold12pt7b  // subtitles / mode titles
